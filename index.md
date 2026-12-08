@@ -1,6 +1,6 @@
-# Litet piano / Little Piano
+# Pico Piano
 
-Ett enkelt piano för iPhone. Tryck på en tangent, så hörs tonen. Mer än så är det inte, och så ska det förbli.
+Ett litet, enkelt piano för iPhone. Tryck på en tangent, så hörs tonen. Mer än så är det inte, och så ska det förbli.
 
 ## Support
 
@@ -10,7 +10,7 @@ Tips: håll in på tonnamnet i toppraden för att byta mellan svenska tonnamn oc
 
 ## In English
 
-Little Piano is a simple piano for iPhone. Tap a key and hear the note. That is all it does, and it will stay that way.
+Pico Piano is a tiny, simple piano for iPhone. Tap a key and hear the note. That is all it does, and it will stay that way.
 
 Questions or problems? Email tomas.soderqvist@gmail.com.
 
